@@ -1,0 +1,390 @@
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background: #fff;
+  color: #102a42;
+  line-height: 1.5;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+h2 {
+  letter-spacing: 2px;
+  text-transform: capitalize;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  font-size: 2.25rem;
+}
+
+h4 {
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  line-height: 1.25;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+  transition: background 0.3s linear, box-shadow 0.3s linear;
+}
+
+.nav-center {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  transition: all 0.3s linear;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.25rem;
+  letter-spacing: 2px;
+  margin-bottom: 0;
+}
+
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border-color: transparent;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+}
+
+.nav-links a {
+  color: #fff;
+  margin: 0 0.75rem;
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  transition: color 0.3s linear;
+}
+
+.nav-links a:hover {
+  color: #c59d5f;
+}
+
+.fixed-nav {
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.fixed-nav .nav-center {
+  padding: 0.5rem 1.5rem;
+}
+
+.fixed-nav .logo,
+.fixed-nav .nav-links a,
+.fixed-nav .nav-toggle {
+  color: #102a42;
+}
+
+.fixed-nav .nav-links a:hover {
+  color: #c59d5f;
+}
+
+.section {
+  padding: 5rem 1rem;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.title span {
+  color: #c59d5f;
+}
+
+.home {
+  min-height: 100vh;
+  background: linear-gradient(rgba(63, 71, 90, 0.7), rgba(63, 71, 90, 0.7)),
+    url("https://picsum.photos/seed/scrollhero/1600/900") center/cover no-repeat;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  position: relative;
+  padding: 0 1rem;
+}
+
+.banner {
+  color: #fff;
+}
+
+.banner h1 {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.banner p {
+  max-width: 35rem;
+  margin: 0 auto 1.5rem;
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border: 2px solid #fff;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: all 0.3s linear;
+  cursor: pointer;
+  background: transparent;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #222;
+}
+
+.scroll-down {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+}
+
+.scroll-down i {
+  display: block;
+  margin: 0.5rem auto 0;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.about-center {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-img img {
+  width: 100%;
+  display: block;
+  border-radius: 0.25rem;
+}
+
+.about-info p {
+  color: #617d98;
+  margin-bottom: 1rem;
+}
+
+.about-info .btn {
+  background: #c59d5f;
+  border-color: #c59d5f;
+  color: #fff;
+}
+
+.about-info .btn:hover {
+  background: #a17c41;
+  border-color: #a17c41;
+}
+
+.services {
+  background: #f1f5f8;
+}
+
+.services-center {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.service {
+  background: #fff;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 0.25rem;
+}
+
+.service i {
+  font-size: 2rem;
+  color: #c59d5f;
+  margin-bottom: 0.75rem;
+}
+
+.service p {
+  color: #617d98;
+  margin-bottom: 0;
+}
+
+.tours-center {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.tour-card {
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 0.25rem;
+  overflow: hidden;
+}
+
+.tour-img-container {
+  position: relative;
+  height: 15rem;
+}
+
+.tour-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tour-date {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #c59d5f;
+  color: #fff;
+  padding: 0.25rem 0.5rem;
+  text-transform: capitalize;
+  font-size: 0.8rem;
+}
+
+.tour-info {
+  padding: 1.25rem;
+}
+
+.tour-info p {
+  color: #617d98;
+}
+
+.tour-footer {
+  display: flex;
+  justify-content: space-between;
+  background: #f1f5f8;
+  padding: 0.75rem 1rem;
+  text-transform: capitalize;
+  font-size: 0.8rem;
+}
+
+.tour-footer p {
+  margin-bottom: 0;
+  color: #49a6e9;
+}
+
+.tour-footer span i {
+  margin-right: 0.25rem;
+}
+
+.footer {
+  background: #222;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.footer p {
+  margin-bottom: 0;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.top-link {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #49a6e9;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  border-radius: 0.25rem;
+  visibility: hidden;
+  z-index: 6;
+}
+
+.show-link {
+  visibility: visible;
+}
+
+@media (max-width: 800px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    flex-direction: column;
+    height: 0;
+    overflow: hidden;
+    transition: height 0.3s linear;
+  }
+
+  .nav-links.show-links {
+    height: 12rem;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: #102a42;
+    margin: 0;
+  }
+
+  .nav-links a:hover {
+    background: #f1f5f8;
+  }
+
+  .banner h1 {
+    font-size: 2.25rem;
+  }
+}

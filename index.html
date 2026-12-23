@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Project</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-center">
+        <h4 class="logo">coding addict</h4>
+        <button class="nav-toggle" aria-label="toggle links">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#home" class="scroll-link">home</a></li>
+          <li><a href="#about" class="scroll-link">about</a></li>
+          <li><a href="#services" class="scroll-link">services</a></li>
+          <li><a href="#tours" class="scroll-link">tours</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="home" class="section home">
+      <div class="banner">
+        <h1>scroll project</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum,
+          facilis quaerat minima voluptate magnam vitae.
+        </p>
+        <a href="#tours" class="btn hero-btn scroll-link">explore tours</a>
+      </div>
+      <a href="#about" class="scroll-down scroll-link">
+        scroll down
+        <i class="fas fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="title">
+        <h2>about <span>us</span></h2>
+      </div>
+      <div class="about-center">
+        <article class="about-img">
+          <img src="https://picsum.photos/seed/aboutus/800/600" alt="about" />
+        </article>
+        <article class="about-info">
+          <h2>welcome to about page</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet
+            distinctio rem nisi dolorum, explicabo corporis quas sint impedit
+            vitae, recusandae architecto!
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
+            pariatur voluptatum doloribus placeat atque dolorum.
+          </p>
+          <a href="#services" class="btn scroll-link">read more</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="title">
+        <h2>our <span>services</span></h2>
+      </div>
+      <div class="services-center">
+        <article class="service">
+          <i class="fas fa-wallet fa-fw"></i>
+          <h4>saving money</h4>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores,
+            officia.
+          </p>
+        </article>
+        <article class="service">
+          <i class="fas fa-tree fa-fw"></i>
+          <h4>endless hiking</h4>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores,
+            officia.
+          </p>
+        </article>
+        <article class="service">
+          <i class="fas fa-socks fa-fw"></i>
+          <h4>amazing comfort</h4>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores,
+            officia.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tours" class="section tours">
+      <div class="title">
+        <h2>featured <span>tours</span></h2>
+      </div>
+      <div class="tours-center">
+        <article class="tour-card">
+          <div class="tour-img-container">
+            <img src="https://picsum.photos/seed/tibet/600/400" alt="tibet" />
+            <p class="tour-date">august 26th, 2020</p>
+          </div>
+          <div class="tour-info">
+            <h4>tibet adventure</h4>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque
+              vitae tempore voluptatum maxime reprehenderit eum quod.
+            </p>
+            <div class="tour-footer">
+              <p><span><i class="fas fa-map"></i> china</span></p>
+              <p>6 days</p>
+              <p>from $2100</p>
+            </div>
+          </div>
+        </article>
+        <article class="tour-card">
+          <div class="tour-img-container">
+            <img src="https://picsum.photos/seed/bali/600/400" alt="bali" />
+            <p class="tour-date">october 1st, 2020</p>
+          </div>
+          <div class="tour-info">
+            <h4>best of java</h4>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque
+              vitae tempore voluptatum maxime reprehenderit eum quod.
+            </p>
+            <div class="tour-footer">
+              <p><span><i class="fas fa-map"></i> indonesia</span></p>
+              <p>11 days</p>
+              <p>from $1400</p>
+            </div>
+          </div>
+        </article>
+        <article class="tour-card">
+          <div class="tour-img-container">
+            <img src="https://picsum.photos/seed/nepal/600/400" alt="nepal" />
+            <p class="tour-date">september 15th, 2020</p>
+          </div>
+          <div class="tour-info">
+            <h4>explore hongkong</h4>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque
+              vitae tempore voluptatum maxime reprehenderit eum quod.
+            </p>
+            <div class="tour-footer">
+              <p><span><i class="fas fa-map"></i> hongkong</span></p>
+              <p>8 days</p>
+              <p>from $5000</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="section footer">
+      <p>
+        copyright &copy; backroads travel tours company
+        <span class="date"></span>. all rights reserved
+      </p>
+    </footer>
+
+    <a class="top-link scroll-link" href="#home" aria-label="back to top">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="app.js"></script>
+  </body>
+</html>
